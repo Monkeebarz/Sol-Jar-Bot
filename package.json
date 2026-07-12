@@ -1,0 +1,21 @@
+{
+  "name": "sol-jar-bot",
+  "version": "1.0.0",
+  "description": "SOL Jar Discord Bot - Solana tip jar management for Discord servers",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "@solana/web3.js": "^1.87.6",
+    "mysql2": "^3.6.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0",
+    "@types/node": "^20.10.0"
+  }
+}
